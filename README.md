@@ -1,0 +1,1 @@
+# Mapa-de-Calor.-Estudo-Mercadol-gico-
